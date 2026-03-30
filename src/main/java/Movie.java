@@ -1,4 +1,9 @@
-package PACKAGE_NAME;
 
 public class Movie {
+  String title,
+          genre;
+  int rating;
+  void playIt(){
+    System.out.println("Проигрывание фильма");
+  }
 }
